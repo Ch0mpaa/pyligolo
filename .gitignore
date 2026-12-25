@@ -11,3 +11,8 @@ build/
 *.egg-info/
 .env
 .DS_Store
+
+# ligolo proxy state (never commit)
+ligolo-ng.yaml
+ligolo-ng.history
+ligolo-selfcerts/
