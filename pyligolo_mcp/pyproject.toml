@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pyligolo-mcp"
+version = "0.1.0"
+description = "MCP server for pyligolo + ligolo-ng operations (agent delivery, tailscale-safe preflight)."
+requires-python = ">=3.10"
+license = "AGPL-3.0-or-later"
+dependencies = [
+    "mcp>=1.0",
+    "pyligolo>=0.1.0",
+]
+
+[project.scripts]
+pyligolo-mcp = "pyligolo_mcp.server:mcp.run"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pyligolo_mcp"]

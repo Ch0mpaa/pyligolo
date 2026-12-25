@@ -1,0 +1,23 @@
+pyligolo
+========
+
+Pure-python agent compatible with the ligolo-ng v0.9.3 wire protocol.
+
+Original ligolo-ng (operator proxy + reference Go agent):
+    Copyright (C) 2025 Nicolas Chatelain (@nicocha30)
+    https://github.com/nicocha30/ligolo-ng
+    Licensed under GNU AGPL-3.0-or-later.
+
+This project (pyligolo) is an independent reimplementation of the agent
+side of the protocol, written to run in environments where a Go binary
+cannot be dropped (python-only RCE, AV-blocked, minimal container). It
+speaks the msgpack-over-yamux-over-TLS protocol defined in upstream's
+``pkg/protocol`` at tag ``v0.9.3`` and pairs with the stock
+``ligolo-proxy``.
+
+pyligolo is not affiliated with or endorsed by the upstream project. The
+AGPL-3.0 licence applies (same terms as upstream).
+
+Third-party components (runtime):
+    - msgpack-python (Apache 2.0) https://github.com/msgpack/msgpack-python
+    - netifaces (MIT, optional)   https://github.com/al45tair/netifaces
